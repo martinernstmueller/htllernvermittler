@@ -1,0 +1,1266 @@
+{
+  "id": "229641cf-a4d5-445b-855a-23ce263a203a",
+  "type": "Project",
+  "name": "HTLLernVermittler",
+  "description": "This Project connects students in order to support students with week knowledge in a subject by students with good knowledge in this subject.",
+  "owner": "Martin M\u00fcller",
+  "createdAt": "2026-02-27T09:47:24.436Z",
+  "currentDiagramType": "ClassDiagram",
+  "diagrams": {
+    "ClassDiagram": {
+      "id": "39cbb9f9-a12b-4e62-bca5-f12a03e2e349",
+      "title": "Class Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "ClassDiagram",
+        "size": {
+          "width": 1160,
+          "height": 560
+        },
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "elements": {
+          "766e8038-e8e2-4eaa-a747-bfab5fed7d1f": {
+            "id": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+            "name": "Student",
+            "type": "Class",
+            "owner": null,
+            "bounds": {
+              "x": -370,
+              "y": -260,
+              "width": 240,
+              "height": 130
+            },
+            "attributes": [
+              "98ec1b28-f6d7-48bc-a621-e9b1703990ad",
+              "e7ac9406-9f5b-4b0f-9eee-6875a132e526"
+            ],
+            "methods": [
+              "3b2e15aa-c6f5-432d-a6be-04446bb7765c"
+            ]
+          },
+          "98ec1b28-f6d7-48bc-a621-e9b1703990ad": {
+            "id": "98ec1b28-f6d7-48bc-a621-e9b1703990ad",
+            "name": "Name",
+            "type": "ClassAttribute",
+            "owner": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+            "bounds": {
+              "x": -369.5,
+              "y": -219.5,
+              "width": 239,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "e7ac9406-9f5b-4b0f-9eee-6875a132e526": {
+            "id": "e7ac9406-9f5b-4b0f-9eee-6875a132e526",
+            "name": "Class",
+            "type": "ClassAttribute",
+            "owner": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+            "bounds": {
+              "x": -369.5,
+              "y": -189.5,
+              "width": 239,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "3b2e15aa-c6f5-432d-a6be-04446bb7765c": {
+            "id": "3b2e15aa-c6f5-432d-a6be-04446bb7765c",
+            "name": "+ AddSubject(subject): bool",
+            "type": "ClassMethod",
+            "owner": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+            "bounds": {
+              "x": -369.5,
+              "y": -159.5,
+              "width": 239,
+              "height": 30
+            },
+            "code": "def AddSubject(subject) -> bool {\n    // Add your implementation here\n    Subjects.add(subject);\n\treturn true\n\n}\n",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "bal",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          },
+          "a41c89fc-f842-4595-99ab-1fee452fb04a": {
+            "id": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+            "name": "Subject",
+            "type": "Class",
+            "owner": null,
+            "bounds": {
+              "x": -560,
+              "y": 30,
+              "width": 160,
+              "height": 70
+            },
+            "attributes": [
+              "59d6d08b-fe39-4bed-816b-e6774fc4dcda"
+            ],
+            "methods": []
+          },
+          "59d6d08b-fe39-4bed-816b-e6774fc4dcda": {
+            "id": "59d6d08b-fe39-4bed-816b-e6774fc4dcda",
+            "name": "Name",
+            "type": "ClassAttribute",
+            "owner": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+            "bounds": {
+              "x": -559.5,
+              "y": 70.5,
+              "width": 159,
+              "height": 30
+            },
+            "code": "",
+            "visibility": "public",
+            "attributeType": "str",
+            "implementationType": "none",
+            "stateMachineId": "",
+            "quantumCircuitId": ""
+          }
+        },
+        "relationships": {
+          "1b8ca500-f033-46ca-9c63-0a41825cf91b": {
+            "id": "1b8ca500-f033-46ca-9c63-0a41825cf91b",
+            "name": "SubjectsOfStudent",
+            "type": "ClassBidirectional",
+            "owner": null,
+            "bounds": {
+              "x": -485,
+              "y": -205,
+              "width": 115,
+              "height": 245
+            },
+            "path": [
+              {
+                "x": 115,
+                "y": 10
+              },
+              {
+                "x": 5,
+                "y": 10
+              },
+              {
+                "x": 5,
+                "y": 235
+              }
+            ],
+            "source": {
+              "direction": "Left",
+              "element": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+              "multiplicity": "1..n",
+              "role": ""
+            },
+            "target": {
+              "direction": "Up",
+              "element": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+              "multiplicity": "1..n",
+              "role": ""
+            },
+            "isManuallyLayouted": false
+          }
+        },
+        "assessments": {}
+      },
+      "lastUpdate": "2026-02-27T10:12:17.262Z"
+    },
+    "ObjectDiagram": {
+      "id": "af567e07-d987-4f4b-b33b-ad078239d7fc",
+      "title": "Object Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "ObjectDiagram",
+        "size": {
+          "width": 40,
+          "height": 40
+        },
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "elements": {},
+        "relationships": {},
+        "assessments": {},
+        "referenceDiagramData": {
+          "version": "3.0.0",
+          "type": "ClassDiagram",
+          "size": {
+            "width": 1160,
+            "height": 560
+          },
+          "interactive": {
+            "elements": {},
+            "relationships": {}
+          },
+          "elements": {
+            "766e8038-e8e2-4eaa-a747-bfab5fed7d1f": {
+              "id": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+              "name": "Student",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -370,
+                "y": -260,
+                "width": 240,
+                "height": 160
+              },
+              "attributes": [
+                "98ec1b28-f6d7-48bc-a621-e9b1703990ad",
+                "e7ac9406-9f5b-4b0f-9eee-6875a132e526",
+                "5a6d685b-2e7c-43b3-8a21-660fe28593f1"
+              ],
+              "methods": [
+                "3b2e15aa-c6f5-432d-a6be-04446bb7765c"
+              ]
+            },
+            "98ec1b28-f6d7-48bc-a621-e9b1703990ad": {
+              "id": "98ec1b28-f6d7-48bc-a621-e9b1703990ad",
+              "name": "Name",
+              "type": "ClassAttribute",
+              "owner": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+              "bounds": {
+                "x": -369.5,
+                "y": -219.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": ""
+            },
+            "e7ac9406-9f5b-4b0f-9eee-6875a132e526": {
+              "id": "e7ac9406-9f5b-4b0f-9eee-6875a132e526",
+              "name": "Class",
+              "type": "ClassAttribute",
+              "owner": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+              "bounds": {
+                "x": -369.5,
+                "y": -189.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": ""
+            },
+            "5a6d685b-2e7c-43b3-8a21-660fe28593f1": {
+              "id": "5a6d685b-2e7c-43b3-8a21-660fe28593f1",
+              "name": "Subjects",
+              "type": "ClassAttribute",
+              "owner": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+              "bounds": {
+                "x": -369.5,
+                "y": -159.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "any",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": ""
+            },
+            "3b2e15aa-c6f5-432d-a6be-04446bb7765c": {
+              "id": "3b2e15aa-c6f5-432d-a6be-04446bb7765c",
+              "name": "+ AddSubject(subject): bool",
+              "type": "ClassMethod",
+              "owner": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+              "bounds": {
+                "x": -369.5,
+                "y": -129.5,
+                "width": 239,
+                "height": 30
+              },
+              "code": "def AddSubject(subject) -> bool {\n    // Add your implementation here\n    Subjects.add(subject);\n\treturn true\n\n}\n",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "bal",
+              "stateMachineId": "",
+              "quantumCircuitId": ""
+            },
+            "a41c89fc-f842-4595-99ab-1fee452fb04a": {
+              "id": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+              "name": "Subject",
+              "type": "Class",
+              "owner": null,
+              "bounds": {
+                "x": -560,
+                "y": 30,
+                "width": 160,
+                "height": 70
+              },
+              "attributes": [
+                "59d6d08b-fe39-4bed-816b-e6774fc4dcda"
+              ],
+              "methods": []
+            },
+            "59d6d08b-fe39-4bed-816b-e6774fc4dcda": {
+              "id": "59d6d08b-fe39-4bed-816b-e6774fc4dcda",
+              "name": "Name",
+              "type": "ClassAttribute",
+              "owner": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+              "bounds": {
+                "x": -559.5,
+                "y": 70.5,
+                "width": 159,
+                "height": 30
+              },
+              "code": "",
+              "visibility": "public",
+              "attributeType": "str",
+              "implementationType": "none",
+              "stateMachineId": "",
+              "quantumCircuitId": ""
+            }
+          },
+          "relationships": {
+            "1b8ca500-f033-46ca-9c63-0a41825cf91b": {
+              "id": "1b8ca500-f033-46ca-9c63-0a41825cf91b",
+              "name": "SubjectsOfStudent",
+              "type": "ClassBidirectional",
+              "owner": null,
+              "bounds": {
+                "x": -485,
+                "y": -190,
+                "width": 115,
+                "height": 230
+              },
+              "path": [
+                {
+                  "x": 115,
+                  "y": 10
+                },
+                {
+                  "x": 5,
+                  "y": 10
+                },
+                {
+                  "x": 5,
+                  "y": 220
+                }
+              ],
+              "source": {
+                "direction": "Left",
+                "element": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+                "multiplicity": "1..n",
+                "role": ""
+              },
+              "target": {
+                "direction": "Up",
+                "element": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+                "multiplicity": "1..n",
+                "role": ""
+              },
+              "isManuallyLayouted": false
+            }
+          },
+          "assessments": {}
+        }
+      },
+      "lastUpdate": "2026-02-27T10:05:40.994Z"
+    },
+    "StateMachineDiagram": {
+      "id": "d26f0037-ac27-46df-8bfe-ff70ab5a23de",
+      "title": "State Machine Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "StateMachineDiagram",
+        "size": {
+          "width": 1400,
+          "height": 740
+        },
+        "elements": {},
+        "relationships": {},
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "assessments": {}
+      },
+      "lastUpdate": "2026-02-27T09:47:24.436Z"
+    },
+    "AgentDiagram": {
+      "id": "72924ae2-1b57-48aa-9c19-32c8638cdb9e",
+      "title": "Agent Diagram",
+      "model": {
+        "version": "3.0.0",
+        "type": "AgentDiagram",
+        "size": {
+          "width": 1400,
+          "height": 740
+        },
+        "elements": {},
+        "relationships": {},
+        "interactive": {
+          "elements": {},
+          "relationships": {}
+        },
+        "assessments": {}
+      },
+      "lastUpdate": "2026-02-27T09:47:24.436Z"
+    },
+    "GUINoCodeDiagram": {
+      "id": "e573fdaf-2707-4850-a5f1-a6a4b91692aa",
+      "title": "GUI Diagram",
+      "model": {
+        "pages": [
+          {
+            "name": "Student",
+            "frames": [
+              {
+                "component": {
+                  "type": "wrapper",
+                  "stylable": [
+                    "background",
+                    "background-color",
+                    "background-image",
+                    "background-repeat",
+                    "background-attachment",
+                    "background-position",
+                    "background-size"
+                  ],
+                  "components": [
+                    {
+                      "attributes": {
+                        "id": "iwvth"
+                      },
+                      "components": [
+                        {
+                          "tagName": "nav",
+                          "attributes": {
+                            "id": "itkhk"
+                          },
+                          "components": [
+                            {
+                              "tagName": "h2",
+                              "type": "text",
+                              "attributes": {
+                                "id": "ida3z"
+                              },
+                              "components": [
+                                {
+                                  "type": "textnode",
+                                  "content": "BESSER"
+                                }
+                              ]
+                            },
+                            {
+                              "attributes": {
+                                "id": "if9dh"
+                              },
+                              "components": [
+                                {
+                                  "type": "link",
+                                  "attributes": {
+                                    "href": "/student",
+                                    "id": "i5v3s"
+                                  },
+                                  "components": [
+                                    {
+                                      "type": "textnode",
+                                      "content": "Student"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "link",
+                                  "attributes": {
+                                    "href": "/subject",
+                                    "id": "ianiz"
+                                  },
+                                  "components": [
+                                    {
+                                      "type": "textnode",
+                                      "content": "Subject"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "attributes": {
+                                "id": "i97if"
+                              },
+                              "components": [
+                                {
+                                  "type": "textnode",
+                                  "content": "\u00a9 2026 BESSER. All rights reserved."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tagName": "main",
+                          "attributes": {
+                            "id": "id6bj"
+                          },
+                          "components": [
+                            {
+                              "tagName": "h1",
+                              "type": "text",
+                              "attributes": {
+                                "id": "ijlet"
+                              },
+                              "components": [
+                                {
+                                  "type": "textnode",
+                                  "content": "Student"
+                                }
+                              ]
+                            },
+                            {
+                              "tagName": "p",
+                              "type": "text",
+                              "attributes": {
+                                "id": "i099f"
+                              },
+                              "components": [
+                                {
+                                  "type": "textnode",
+                                  "content": "Manage Student data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "table",
+                              "style": "",
+                              "classes": [
+                                "has-data-binding"
+                              ],
+                              "attributes": {
+                                "chart-color": "#2c3e50",
+                                "chart-title": "Student List",
+                                "data-source": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+                                "show-header": "true",
+                                "striped-rows": "false",
+                                "show-pagination": "true",
+                                "rows-per-page": "5",
+                                "action-buttons": "true",
+                                "columns": [
+                                  {
+                                    "field": "Name",
+                                    "label": "Name",
+                                    "columnType": "field",
+                                    "_expanded": false
+                                  },
+                                  {
+                                    "field": "Class",
+                                    "label": "Class",
+                                    "columnType": "field",
+                                    "_expanded": false
+                                  },
+                                  {
+                                    "field": "Subjects",
+                                    "label": "Subjects",
+                                    "columnType": "field",
+                                    "_expanded": false
+                                  },
+                                  {
+                                    "field": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+                                    "label": "A41c89fc-F842-4595-99ab-1fee452fb04a",
+                                    "columnType": "lookup",
+                                    "lookupEntity": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+                                    "lookupField": "Name",
+                                    "_expanded": false
+                                  }
+                                ],
+                                "id": "table-student-0",
+                                "filter": ""
+                              },
+                              "chart-title": "Student List",
+                              "data-source": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+                              "show-header": "true",
+                              "striped-rows": "false",
+                              "show-pagination": "true",
+                              "action-buttons": "true",
+                              "rows-per-page": "5",
+                              "filter": "",
+                              "columns": [
+                                {
+                                  "field": "Name",
+                                  "label": "Name",
+                                  "columnType": "field",
+                                  "_expanded": false
+                                },
+                                {
+                                  "field": "Class",
+                                  "label": "Class",
+                                  "columnType": "field",
+                                  "_expanded": false
+                                },
+                                {
+                                  "field": "Subjects",
+                                  "label": "Subjects",
+                                  "columnType": "field",
+                                  "_expanded": false
+                                },
+                                {
+                                  "field": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+                                  "label": "A41c89fc-F842-4595-99ab-1fee452fb04a",
+                                  "columnType": "lookup",
+                                  "lookupEntity": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+                                  "lookupField": "Name",
+                                  "_expanded": false
+                                }
+                              ],
+                              "components": [
+                                {
+                                  "type": "tbody",
+                                  "draggable": [
+                                    "table"
+                                  ],
+                                  "droppable": [
+                                    "tr"
+                                  ],
+                                  "components": [
+                                    {
+                                      "type": "row",
+                                      "draggable": [
+                                        "thead",
+                                        "tbody",
+                                        "tfoot"
+                                      ],
+                                      "droppable": [
+                                        "th",
+                                        "td"
+                                      ],
+                                      "classes": [
+                                        "row"
+                                      ],
+                                      "components": [
+                                        {
+                                          "type": "cell",
+                                          "draggable": [
+                                            "tr"
+                                          ],
+                                          "classes": [
+                                            "cell"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "chart-color": "#2c3e50"
+                            },
+                            {
+                              "attributes": {
+                                "id": "ivlgu"
+                              },
+                              "components": [
+                                {
+                                  "type": "action-button",
+                                  "style": "",
+                                  "classes": [
+                                    "action-button-component"
+                                  ],
+                                  "attributes": {
+                                    "type": "button",
+                                    "data-button-label": "+ AddSubject",
+                                    "data-action-type": "run-method",
+                                    "data-method-class": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+                                    "data-method": "3b2e15aa-c6f5-432d-a6be-04446bb7765c",
+                                    "data-instance-source": "table-student-0",
+                                    "id": "i1w8u"
+                                  },
+                                  "button-label": "+ AddSubject",
+                                  "action-type": "run-method",
+                                  "method-class": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+                                  "method": "3b2e15aa-c6f5-432d-a6be-04446bb7765c",
+                                  "instance-source": "table-student-0",
+                                  "components": [
+                                    {
+                                      "type": "textnode",
+                                      "content": "+ AddSubject"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "head": {
+                    "type": "head"
+                  },
+                  "docEl": {
+                    "tagName": "html"
+                  }
+                },
+                "id": "CgP2ESvj2ZyGdg1a"
+              }
+            ],
+            "id": "page-student-0",
+            "route_path": "/student"
+          },
+          {
+            "name": "Subject",
+            "frames": [
+              {
+                "component": {
+                  "type": "wrapper",
+                  "stylable": [
+                    "background",
+                    "background-color",
+                    "background-image",
+                    "background-repeat",
+                    "background-attachment",
+                    "background-position",
+                    "background-size"
+                  ],
+                  "components": [
+                    {
+                      "attributes": {
+                        "id": "ifw6d"
+                      },
+                      "components": [
+                        {
+                          "tagName": "nav",
+                          "attributes": {
+                            "id": "ibsxz"
+                          },
+                          "components": [
+                            {
+                              "tagName": "h2",
+                              "type": "text",
+                              "attributes": {
+                                "id": "idewp"
+                              },
+                              "components": [
+                                {
+                                  "type": "textnode",
+                                  "content": "BESSER"
+                                }
+                              ]
+                            },
+                            {
+                              "attributes": {
+                                "id": "ipa5u"
+                              },
+                              "components": [
+                                {
+                                  "type": "link",
+                                  "attributes": {
+                                    "href": "/student",
+                                    "id": "i6uwk"
+                                  },
+                                  "components": [
+                                    {
+                                      "type": "textnode",
+                                      "content": "Student"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "link",
+                                  "attributes": {
+                                    "href": "/subject",
+                                    "id": "inahf"
+                                  },
+                                  "components": [
+                                    {
+                                      "type": "textnode",
+                                      "content": "Subject"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "attributes": {
+                                "id": "ia7vh"
+                              },
+                              "components": [
+                                {
+                                  "type": "textnode",
+                                  "content": "\u00a9 2026 BESSER. All rights reserved."
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tagName": "main",
+                          "attributes": {
+                            "id": "i1wri"
+                          },
+                          "components": [
+                            {
+                              "tagName": "h1",
+                              "type": "text",
+                              "attributes": {
+                                "id": "iqnbi"
+                              },
+                              "components": [
+                                {
+                                  "type": "textnode",
+                                  "content": "Subject"
+                                }
+                              ]
+                            },
+                            {
+                              "tagName": "p",
+                              "type": "text",
+                              "attributes": {
+                                "id": "iqeyv"
+                              },
+                              "components": [
+                                {
+                                  "type": "textnode",
+                                  "content": "Manage Subject data"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "table",
+                              "style": "",
+                              "classes": [
+                                "has-data-binding"
+                              ],
+                              "attributes": {
+                                "chart-color": "#2c3e50",
+                                "chart-title": "Subject List",
+                                "data-source": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+                                "show-header": "true",
+                                "striped-rows": "false",
+                                "show-pagination": "true",
+                                "rows-per-page": "5",
+                                "action-buttons": "true",
+                                "columns": [
+                                  {
+                                    "field": "Name",
+                                    "label": "Name",
+                                    "columnType": "field",
+                                    "_expanded": false
+                                  },
+                                  {
+                                    "field": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+                                    "label": "766e8038-E8e2-4eaa-A747-Bfab5fed7d1f",
+                                    "columnType": "lookup",
+                                    "lookupEntity": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+                                    "lookupField": "Name",
+                                    "_expanded": false
+                                  }
+                                ],
+                                "id": "table-subject-1",
+                                "filter": ""
+                              },
+                              "chart-title": "Subject List",
+                              "data-source": "a41c89fc-f842-4595-99ab-1fee452fb04a",
+                              "show-header": "true",
+                              "striped-rows": "false",
+                              "show-pagination": "true",
+                              "action-buttons": "true",
+                              "rows-per-page": "5",
+                              "filter": "",
+                              "columns": [
+                                {
+                                  "field": "Name",
+                                  "label": "Name",
+                                  "columnType": "field",
+                                  "_expanded": false
+                                },
+                                {
+                                  "field": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+                                  "label": "766e8038-E8e2-4eaa-A747-Bfab5fed7d1f",
+                                  "columnType": "lookup",
+                                  "lookupEntity": "766e8038-e8e2-4eaa-a747-bfab5fed7d1f",
+                                  "lookupField": "Name",
+                                  "_expanded": false
+                                }
+                              ],
+                              "components": [
+                                {
+                                  "type": "tbody",
+                                  "draggable": [
+                                    "table"
+                                  ],
+                                  "droppable": [
+                                    "tr"
+                                  ],
+                                  "components": [
+                                    {
+                                      "type": "row",
+                                      "draggable": [
+                                        "thead",
+                                        "tbody",
+                                        "tfoot"
+                                      ],
+                                      "droppable": [
+                                        "th",
+                                        "td"
+                                      ],
+                                      "classes": [
+                                        "row"
+                                      ],
+                                      "components": [
+                                        {
+                                          "type": "cell",
+                                          "draggable": [
+                                            "tr"
+                                          ],
+                                          "classes": [
+                                            "cell"
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "chart-color": "#2c3e50"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "head": {
+                    "type": "head"
+                  },
+                  "docEl": {
+                    "tagName": "html"
+                  }
+                },
+                "id": "8PsvBLFPuyKpENi7"
+              }
+            ],
+            "id": "page-subject-1",
+            "route_path": "/subject"
+          }
+        ],
+        "styles": [
+          {
+            "selectors": [
+              "#ida3z"
+            ],
+            "style": {
+              "margin-top": "0",
+              "font-size": "24px",
+              "margin-bottom": "30px",
+              "font-weight": "bold"
+            }
+          },
+          {
+            "selectors": [
+              "#i5v3s"
+            ],
+            "style": {
+              "color": "white",
+              "text-decoration": "none",
+              "padding": "10px 15px",
+              "display": "block",
+              "background": "rgba(255,255,255,0.2)",
+              "border-radius": "4px",
+              "margin-bottom": "5px"
+            }
+          },
+          {
+            "selectors": [
+              "#ianiz"
+            ],
+            "style": {
+              "color": "white",
+              "text-decoration": "none",
+              "padding": "10px 15px",
+              "display": "block",
+              "background": "transparent",
+              "border-radius": "4px",
+              "margin-bottom": "5px"
+            }
+          },
+          {
+            "selectors": [
+              "#if9dh"
+            ],
+            "style": {
+              "display": "flex",
+              "flex-direction": "column",
+              "flex": "1"
+            }
+          },
+          {
+            "selectors": [
+              "#i97if"
+            ],
+            "style": {
+              "margin-top": "auto",
+              "padding-top": "20px",
+              "border-top": "1px solid rgba(255,255,255,0.2)",
+              "font-size": "11px",
+              "opacity": "0.8",
+              "text-align": "center"
+            }
+          },
+          {
+            "selectors": [
+              "#itkhk"
+            ],
+            "style": {
+              "width": "250px",
+              "background": "linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)",
+              "color": "white",
+              "padding": "20px",
+              "overflow-y": "auto",
+              "display": "flex",
+              "flex-direction": "column"
+            }
+          },
+          {
+            "selectors": [
+              "#ijlet"
+            ],
+            "style": {
+              "margin-top": "0",
+              "color": "#333",
+              "font-size": "32px",
+              "margin-bottom": "10px"
+            }
+          },
+          {
+            "selectors": [
+              "#i099f"
+            ],
+            "style": {
+              "color": "#666",
+              "margin-bottom": "30px"
+            }
+          },
+          {
+            "selectors": [
+              "#table-student-0"
+            ],
+            "style": {
+              "width": "100%",
+              "min-height": "400px"
+            }
+          },
+          {
+            "selectors": [
+              "#i1w8u"
+            ],
+            "style": {
+              "display": "inline-flex",
+              "align-items": "center",
+              "padding": "6px 14px",
+              "background": "linear-gradient(90deg, #2563eb 0%, #1e40af 100%)",
+              "color": "#fff",
+              "text-decoration": "none",
+              "border-radius": "4px",
+              "font-size": "13px",
+              "font-weight": "600",
+              "letter-spacing": "0.01em",
+              "cursor": "pointer",
+              "border": "none",
+              "box-shadow": "0 1px 4px rgba(37,99,235,0.10)",
+              "transition": "background 0.2s"
+            }
+          },
+          {
+            "selectors": [
+              "#ivlgu"
+            ],
+            "style": {
+              "margin-top": "20px",
+              "display": "flex",
+              "gap": "10px",
+              "flex-wrap": "wrap"
+            }
+          },
+          {
+            "selectors": [
+              "#id6bj"
+            ],
+            "style": {
+              "flex": "1",
+              "padding": "40px",
+              "overflow-y": "auto",
+              "background": "#f5f5f5"
+            }
+          },
+          {
+            "selectors": [
+              "#iwvth"
+            ],
+            "style": {
+              "display": "flex",
+              "height": "100vh",
+              "font-family": "Arial, sans-serif"
+            }
+          },
+          {
+            "selectors": [
+              "#idewp"
+            ],
+            "style": {
+              "margin-top": "0",
+              "font-size": "24px",
+              "margin-bottom": "30px",
+              "font-weight": "bold"
+            }
+          },
+          {
+            "selectors": [
+              "#i6uwk"
+            ],
+            "style": {
+              "color": "white",
+              "text-decoration": "none",
+              "padding": "10px 15px",
+              "display": "block",
+              "background": "transparent",
+              "border-radius": "4px",
+              "margin-bottom": "5px"
+            }
+          },
+          {
+            "selectors": [
+              "#inahf"
+            ],
+            "style": {
+              "color": "white",
+              "text-decoration": "none",
+              "padding": "10px 15px",
+              "display": "block",
+              "background": "rgba(255,255,255,0.2)",
+              "border-radius": "4px",
+              "margin-bottom": "5px"
+            }
+          },
+          {
+            "selectors": [
+              "#ipa5u"
+            ],
+            "style": {
+              "display": "flex",
+              "flex-direction": "column",
+              "flex": "1"
+            }
+          },
+          {
+            "selectors": [
+              "#ia7vh"
+            ],
+            "style": {
+              "margin-top": "auto",
+              "padding-top": "20px",
+              "border-top": "1px solid rgba(255,255,255,0.2)",
+              "font-size": "11px",
+              "opacity": "0.8",
+              "text-align": "center"
+            }
+          },
+          {
+            "selectors": [
+              "#ibsxz"
+            ],
+            "style": {
+              "width": "250px",
+              "background": "linear-gradient(135deg, #4b3c82 0%, #5a3d91 100%)",
+              "color": "white",
+              "padding": "20px",
+              "overflow-y": "auto",
+              "display": "flex",
+              "flex-direction": "column"
+            }
+          },
+          {
+            "selectors": [
+              "#iqnbi"
+            ],
+            "style": {
+              "margin-top": "0",
+              "color": "#333",
+              "font-size": "32px",
+              "margin-bottom": "10px"
+            }
+          },
+          {
+            "selectors": [
+              "#iqeyv"
+            ],
+            "style": {
+              "color": "#666",
+              "margin-bottom": "30px"
+            }
+          },
+          {
+            "selectors": [
+              "#table-subject-1"
+            ],
+            "style": {
+              "width": "100%",
+              "min-height": "400px"
+            }
+          },
+          {
+            "selectors": [
+              "#i1wri"
+            ],
+            "style": {
+              "flex": "1",
+              "padding": "40px",
+              "overflow-y": "auto",
+              "background": "#f5f5f5"
+            }
+          },
+          {
+            "selectors": [
+              "#ifw6d"
+            ],
+            "style": {
+              "display": "flex",
+              "height": "100vh",
+              "font-family": "Arial, sans-serif"
+            }
+          }
+        ],
+        "assets": [],
+        "symbols": [],
+        "version": "0.21.13"
+      },
+      "lastUpdate": "2026-02-27T10:03:15.686Z"
+    },
+    "QuantumCircuitDiagram": {
+      "id": "1f0dc7e8-51c3-4030-b886-45997e3ea8f5",
+      "title": "Quantum Circuit",
+      "model": {
+        "cols": [],
+        "gates": [],
+        "gateMetadata": {},
+        "classicalBitCount": 0,
+        "version": "1.0.0"
+      },
+      "lastUpdate": "2026-02-27T10:06:27.570Z"
+    }
+  },
+  "settings": {
+    "defaultDiagramType": "ClassDiagram",
+    "autoSave": true,
+    "collaborationEnabled": false
+  }
+}
